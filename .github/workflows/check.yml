@@ -1,0 +1,26 @@
+# 推到 master 或開 PR 時，檢查排版、ESLint、測試和打包都能通過。
+# 部署用 `npm run deploy`（gh-pages 套件推到 gh-pages 分支），不在這裡做。
+name: Check
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run format:check
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build

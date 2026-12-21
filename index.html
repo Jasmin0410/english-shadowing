@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>English Shadowing</title>
+    <meta
+      name="description"
+      content="Read English sentence by sentence and practice shadowing. 逐句朗讀英文文章，練習跟讀與口說。"
+    />
+    <meta name="author" content="Jasmin" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- 加到主畫面（PWA）：iPhone 上以 App 開啟時，資料不會因 7 天沒造訪被清掉 -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#111111" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Shadowing" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <script>
+      // 在畫面出現前套用淺色／深色，避免閃一下（和 ThemeToggle 用同一個 key）
+      (function () {
+        var t = null;
+        try {
+          t = localStorage.getItem('en-reader:theme');
+        } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t =
+            window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+        // 介面語言（預設跟著瀏覽器），規則和 key 都和 i18n.js 的 initialLang() 相同
+        var l = null;
+        try {
+          l = localStorage.getItem('en-reader:lang');
+        } catch (e) {}
+        if (l !== 'en' && l !== 'zh') l = /^zh/i.test(navigator.language) ? 'zh' : 'en';
+        document.documentElement.lang = l === 'zh' ? 'zh-Hant' : 'en';
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"><p class="boot">Loading…</p></div>
+    <script type="module" src="/src/index.jsx"></script>
+  </body>
+</html>
