@@ -187,7 +187,7 @@ const en = {
     {
       h: 'Where are my articles saved?',
       p: [
-        'Only in this browser on this device (browser local storage). Nothing is uploaded, and there is no account — so articles won’t appear on your other devices or in other browsers.',
+        'Only in this browser on this device (browser local storage). This site doesn’t upload or back up your articles (Translate and online voices do send text out — see Privacy), and there is no account — so articles won’t appear on your other devices or in other browsers.',
         'Clearing browsing data, using private/incognito mode, or the browser freeing up space can delete them. Safari may also clear a site’s data if you haven’t visited for about 7 days.',
         'On a phone, use the “Add to Home Screen” button at the top of the page (on iPhone/iPad: Share → “Add to Home Screen”) and open the site from there: it then runs like an app, and its data isn’t cleared after 7 days. The site also asks the browser not to clear its data automatically (the browser decides).',
         'To keep your articles safe, use “Backup / restore” in the sidebar and store the copied text somewhere else (notes app, email, cloud drive).',
@@ -197,7 +197,7 @@ const en = {
       h: 'Translation',
       p: [
         'Translation is into Traditional Chinese, so the “Translate” button (翻譯) only appears when the site’s language is set to Chinese (中).',
-        'When it is on, each sentence, and any word you hover or tap, is sent to Google Translate’s free web service.',
+        'When it is on, the article title, each sentence and any word you hover or tap are sent to Google Translate’s free web service. The setting is remembered, so it stays on until you turn it off.',
       ],
     },
     {
@@ -223,8 +223,11 @@ const en = {
     {
       h: 'Privacy',
       p: [
-        'No sign-up and no ads. This site uses Cloudflare Web Analytics to count visits. It collects basic data such as the page visited, the referring site, browser type, country and loading speed, and it does not use cookies.',
-        'Your articles and images are not part of those statistics. The only other outside service is Google Translate, used only while translation is on.',
+        'No sign-up and no ads, and the site’s creator can’t see your articles. Data goes to other companies in these cases:',
+        'Translation: while “Translate” is on, article titles, sentences and the words you look up are sent to Google Translate.',
+        'Online voices: some voices (such as Edge’s “Online” voices and Chrome’s “Google” voices) create speech over the internet, so the sentences being read are sent to the voice provider. The site picks these first when available; to avoid this, choose a voice built into your device in Playback settings.',
+        'Visit statistics: Cloudflare Web Analytics is used to see how the site is used, such as pages viewed, referring site, browser type, country and loading speed. It doesn’t use cookies, and your article text and images aren’t included.',
+        'Hosting: the site is hosted on GitHub Pages and delivered through Cloudflare, which process connection data such as your IP address.',
       ],
     },
   ],
@@ -395,7 +398,7 @@ const zh = {
     {
       h: '文章存在哪裡？',
       p: [
-        '只存在這台裝置的這個瀏覽器裡（瀏覽器的本機儲存空間），不會上傳到任何地方，也沒有帳號，所以換裝置或換瀏覽器都看不到。',
+        '只存在這台裝置的這個瀏覽器裡（瀏覽器的本機儲存空間），網站不會上傳或備份你的文章（使用翻譯和線上語音時會傳送文字，請見下方「隱私」），也沒有帳號，所以換裝置或換瀏覽器都看不到。',
         '清除瀏覽資料、使用無痕模式，或瀏覽器自動清理空間時，文章可能會被刪除。Safari 在大約 7 天沒有造訪網站時，也可能清掉網站資料。',
         '在手機上，可以按頁面上方的「加到主畫面」按鈕（iPhone／iPad 是點「分享」→「加入主畫面」），之後從主畫面開啟，就會像 App 一樣執行，資料不會因為 7 天沒造訪被清掉。網站也會請瀏覽器不要自動清理資料（是否同意由瀏覽器決定）。',
         '重要的文章請用左側的「備份／還原文章」複製一份，另外存在記事本、Email 或雲端硬碟。',
@@ -404,7 +407,7 @@ const zh = {
     {
       h: '翻譯',
       p: [
-        '打開「翻譯」後，每一句（以及滑過或點選的單字）會傳送到 Google 翻譯。翻譯結果會暫存在這個瀏覽器，同樣的內容不會重複傳送。',
+        '打開「翻譯」後，文章標題、每一句，以及滑過或點選的單字，都會傳送到 Google 翻譯。網站會記住這個設定，直到你關閉為止。翻譯結果會暫存在這個瀏覽器，同樣的內容通常不會重複傳送；刪除文章時，已暫存的翻譯不會一起清掉。',
         '這裡用的是 Google 翻譯的免費網頁服務，不是官方付費 API，請求太多時可能暫時無法使用。機器翻譯不一定正確，請當作參考。',
       ],
     },
@@ -431,8 +434,11 @@ const zh = {
     {
       h: '隱私',
       p: [
-        '不需要註冊，也沒有廣告。這個網站使用 Cloudflare Web Analytics 統計造訪次數，會收集造訪的頁面、從哪個網站連過來、瀏覽器類型、國家／地區和載入速度等基本資料，不使用 Cookie。',
-        '你的文章和圖片不會列入統計。除此之外，唯一會連到的外部服務是 Google 翻譯，而且只在打開翻譯時才會連。',
+        '不需要註冊，沒有廣告，網站作者也看不到你的文章。以下情況會把資料傳給其他公司：',
+        '翻譯：打開「翻譯」時，文章標題、句子和你查的單字會傳送到 Google 翻譯。',
+        '線上語音：有些語音（例如 Edge 的「Online」語音、Chrome 的「Google」語音）需要透過網路產生，朗讀的句子會傳送給語音供應商。有這類語音時，網站會優先選用；如果不想傳送，可以在「播放設定」改選裝置內建的語音。',
+        '流量統計：網站使用 Cloudflare Web Analytics 了解使用情況，例如瀏覽的頁面、來源網站、瀏覽器類型、國家和載入速度。它不使用 Cookie，也不包含你的文章內容和圖片。',
+        '網站主機：網站放在 GitHub Pages，並經由 Cloudflare 傳送，兩者會處理 IP 位址等連線資料。',
       ],
     },
   ],
