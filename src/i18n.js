@@ -223,7 +223,8 @@ const en = {
     {
       h: 'Privacy',
       p: [
-        'No sign-up, no ads, no tracking or analytics. The only outside service is Google Translate, used only while translation is on.',
+        'No sign-up and no ads. This site uses Cloudflare Web Analytics to count visits. It collects basic data such as the page visited, the referring site, browser type, country and loading speed, and it does not use cookies.',
+        'Your articles and images are not part of those statistics. The only other outside service is Google Translate, used only while translation is on.',
       ],
     },
   ],
@@ -430,7 +431,8 @@ const zh = {
     {
       h: '隱私',
       p: [
-        '不需要註冊，沒有廣告，也沒有追蹤或流量分析。唯一會連到的外部服務是 Google 翻譯，而且只在打開翻譯時才會連。',
+        '不需要註冊，也沒有廣告。這個網站使用 Cloudflare Web Analytics 統計造訪次數，會收集造訪的頁面、從哪個網站連過來、瀏覽器類型、國家／地區和載入速度等基本資料，不使用 Cookie。',
+        '你的文章和圖片不會列入統計。除此之外，唯一會連到的外部服務是 Google 翻譯，而且只在打開翻譯時才會連。',
       ],
     },
   ],
